@@ -1,2 +1,2 @@
 # README.md
-My first Git repository
+My first Git repo
